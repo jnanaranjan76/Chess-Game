@@ -1,0 +1,6 @@
+{
+  "name": "Chess",
+  "description": "An elegant, masterfully designed full-stack chess game featuring robust move validation, multiple board themes, pass-and-play, local minimax AI, a live evaluation bar, and smart Gemini-powered interactive chess coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
